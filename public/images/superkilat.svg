@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="supGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#supGrad)"/>
+  <!-- Rocket / Superkilat Speed Symbol -->
+  <circle cx="200" cy="140" r="85" fill="#ffffff" filter="drop-shadow(0px 10px 25px rgba(0,0,0,0.2))"/>
+  <!-- Stopwatch with Fire/Rocket Theme -->
+  <circle cx="200" cy="145" r="50" fill="#fee2e2" stroke="#ef4444" stroke-width="6"/>
+  <path d="M200 115 L200 145 L225 145" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+  <rect x="194" y="85" width="12" height="12" rx="2" fill="#ef4444"/>
+  <!-- Fire / Super Sparks -->
+  <path d="M120 70 Q130 50 145 65 T170 60 Q155 85 120 70 Z" fill="#fbbf24"/>
+  <path d="M270 65 Q285 45 300 60 T320 55 Q305 80 270 65 Z" fill="#f59e0b"/>
+  <!-- Stars -->
+  <polygon points="90,170 95,185 110,185 98,195 102,210 90,200 78,210 82,195 70,185 85,185" fill="#fbbf24"/>
+  <polygon points="315,160 320,175 335,175 323,185 327,200 315,190 303,200 307,185 295,175 310,175" fill="#fbbf24"/>
+  <!-- Badge -->
+  <rect x="90" y="260" width="220" height="30" rx="15" fill="#ffffff" opacity="0.95"/>
+  <text x="200" y="280" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle">SUPERKILAT 5 JAM SELESAI</text>
+</svg>

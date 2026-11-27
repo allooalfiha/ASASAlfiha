@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="expGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#expGrad)"/>
+  <!-- Fast Basket & Iron -->
+  <circle cx="200" cy="140" r="80" fill="#ffffff" filter="drop-shadow(0px 10px 20px rgba(0,0,0,0.15))"/>
+  <!-- Lightning Icon for Speed -->
+  <path d="M205 85 L170 145 L200 145 L185 195 L230 135 L200 135 Z" fill="#f59e0b" stroke="#d97706" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Speed Lines -->
+  <line x1="80" y1="110" x2="120" y2="110" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <line x1="60" y1="135" x2="110" y2="135" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <line x1="85" y1="160" x2="125" y2="160" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="280" y1="120" x2="330" y2="120" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="290" y1="145" x2="340" y2="145" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <!-- Badge -->
+  <rect x="110" y="260" width="180" height="30" rx="15" fill="#ffffff" opacity="0.95"/>
+  <text x="200" y="280" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="middle">EKSPRES 1-2 HARI</text>
+</svg>
